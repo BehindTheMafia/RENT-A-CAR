@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #1a2744;
+  --color-brand-gold: #c9943a;
+  --color-brand-light: #f7f8fc;
+}
+
+body { 
+  background-color: #f0f2f8; 
+  font-family: 'Inter', system-ui, sans-serif; 
+}
+
+.input-field {
+  @apply w-full bg-slate-50 border border-slate-200 text-slate-800 rounded-lg px-3 py-2.5 text-sm outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-all shadow-sm;
+}
+
+.input-label {
+  @apply block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5;
+}
+
+.section-title {
+  @apply text-sm font-bold text-brand-blue border-b-2 border-brand-gold pb-2 mb-4 flex items-center gap-2 uppercase;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
